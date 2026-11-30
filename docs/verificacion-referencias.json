@@ -1,0 +1,52 @@
+{
+  "fecha_verificacion": "2026-11-30",
+  "metodo": "Crossref y resolución HTTP de DOI; no acredita lectura personal",
+  "referencias": [
+    {
+      "doi": "10.1016/j.procs.2025.07.070",
+      "titulo": "MicroArc: Event Driven Analysis and Design Method for Microservices",
+      "autores": [
+        "Ali Yıldız",
+        "Onur Demirörs"
+      ],
+      "publicacion": "Procedia Computer Science",
+      "volumen": "263",
+      "numero": null,
+      "paginas": "583-590",
+      "articulo": null,
+      "fecha_publicacion": {
+        "date-parts": [
+          [
+            2025
+          ]
+        ]
+      },
+      "destino_doi": "https://linkinghub.elsevier.com/retrieve/pii/S1877050925021209",
+      "http": 200
+    },
+    {
+      "doi": "10.1007/s00607-026-01701-5",
+      "titulo": "Consistency challenges in event-driven microservices: a literature review on data, process, and system evolution",
+      "autores": [
+        "Joaquim Luz Bação",
+        "Sérgio Guerreiro"
+      ],
+      "publicacion": "Computing",
+      "volumen": "108",
+      "numero": "7",
+      "paginas": null,
+      "articulo": "110",
+      "fecha_publicacion": {
+        "date-parts": [
+          [
+            2026,
+            6,
+            29
+          ]
+        ]
+      },
+      "destino_doi": "https://link.springer.com/10.1007/s00607-026-01701-5",
+      "http": 200
+    }
+  ]
+}
