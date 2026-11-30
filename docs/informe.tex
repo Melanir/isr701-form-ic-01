@@ -1,0 +1,48 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-tabla]{babel}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{graphicx,csquotes}
+\usepackage[backend=biber,style=ieee]{biblatex}
+\addbibresource{referencias.bib}
+\DeclareFieldFormat[article]{eid}{Art.\addspace no.\addnbspace#1}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={FORM-IC-01: DoorDash y arquitectura orientada a eventos},pdfauthor={Melanie Michelle Muñoz Vera}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\begin{document}
+\hypersetup{pageanchor=false}
+\begin{titlepage}\centering
+\vspace*{1cm}
+{\Large\bfseries Universidad Técnica Estatal de Quevedo\par}
+\vspace{0.5cm}
+{\large Facultad de Ciencias de la Computación\par}
+Carrera de Software\par
+\vspace{1.3cm}
+Aplicaciones Distribuidas\par
+Séptimo nivel, paralelo B\par
+\vspace{1.2cm}
+{\Large\bfseries FORM-IC-01\par}
+{\large Investigación Individual\par}
+\vspace{0.5cm}
+{\Large\bfseries Arquitecturas Distribuidas en la Industria\par}
+\vspace{0.8cm}
+{\large DoorDash: arquitectura orientada a eventos en Iguazu\par}
+\vspace{1.2cm}
+\textbf{Estudiante}\par Melanie Michelle Muñoz Vera\par
+\vspace{0.6cm}
+\textbf{Docente}\par Gleiston Cicerón Guerrero Ulloa\par
+\vspace{0.8cm}
+30 de noviembre de 2026\par
+\vspace{0.6cm}
+\href{https://github.com/Melanir/isr701-form-ic-01}{\small\texttt{https://github.com/Melanir/isr701-form-ic-01}}\par
+\vfill Periodo académico SPA 2026--2027
+\end{titlepage}
+\hypersetup{pageanchor=true}
+\setcounter{page}{1}
+\input{analisis.tex}
+\clearpage
+\printbibliography[title={Referencias}]
+\clearpage
+\input{evidencias.tex}
+\end{document}
