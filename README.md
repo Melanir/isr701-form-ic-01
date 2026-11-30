@@ -20,7 +20,7 @@ docs/          Fuentes LaTeX, bibliografía y PDF del informe
 evidencias/    Capturas originales de lectura de la fuente principal
 ```
 
-Documento: [PDF del informe](docs/informe.pdf). Fuentes: `docs/informe.tex` incorpora `analisis.tex` y `evidencias.tex`; la bibliografía está en `docs/referencias.bib`. El anexo incluye el ejemplo conocido, el estado de la captura y la declaración de IA.
+Documento: [PDF del informe](docs/informe.pdf). Fuentes: `docs/informe.tex` incorpora `analisis.tex` y `evidencias.tex`; la bibliografía está en `docs/referencias.bib`. El anexo incluye el ejemplo conocido y la declaración breve de IA. La captura sigue pendiente, como se indica en este README.
 
 ## Compilación
 
@@ -52,7 +52,7 @@ Se necesita TeX Live o MiKTeX con pdfLaTeX y Biber. Se utilizan los paquetes `fo
 
 ## Estado de la evidencia y fecha
 
-Para añadir la captura real, seguir `evidencias/README.md`. El informe detecta automáticamente `evidencias/lectura-doordash.png` al recompilar. No se ha generado una captura para simular lectura personal.
+Para añadir la captura real, seguir `evidencias/README.md`. Cuando se reciba `evidencias/lectura-doordash.png`, habrá que incorporarla al LaTeX y recompilar. No se ha generado una captura para simular lectura personal.
 
 El cierre comunicado fue el **28 de noviembre de 2026, 23:59**. Esta versión se completó el **30 de noviembre de 2026** y el historial conserva las fechas reales. Publicar después del cierre no acredita una entrega oportuna; su aceptación depende del docente.
 
